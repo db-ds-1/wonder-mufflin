@@ -1,0 +1,33 @@
+# Wonder Mufflin
+
+> The best chocolate muffins in the world
+
+## About
+
+Wonder Mufflin is a blog dedicated to chocolate muffins — recipes, reviews, baking tips, and the rich history behind every bite. We champion fair-trade ingredients, eco-friendly baking, and the pursuit of the perfect muffin.
+
+## Main Content
+
+- Recipes: original and tested chocolate muffin recipes for every skill level
+- Reviews: taste tests and bakery reviews from around the world
+- Tips: baking techniques, ingredient guides, and troubleshooting
+- History: the story of chocolate, muffins, and how they came together
+
+## Recent Articles
+
+- Ultimate Chocolate Chip Muffin Recipe
+- How to Get a Perfect Muffin Dome
+- Best Bakeries for Chocolate Muffins in Paris
+- Classic Chocolate Muffin Recipe
+- Double Chocolate Fudge Muffins
+- Supermarket Chocolate Muffins Ranked
+- Choosing the Right Chocolate for Baking
+- The Origin of Chocolate Muffins
+- How Chocolate Changed Baking Forever
+
+## Technical Information
+
+- Generator: Hugo
+- Hosting: GitHub Pages
+- Sitemap: https://example.org/sitemap.xml
+- RSS: https://example.org/index.xml

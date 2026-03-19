@@ -1,0 +1,60 @@
+ignoreLogs = ['warning-goldmark-raw-html']
+baseURL = 'https://db-ds-1.github.io/wonder-mufflin/'
+languageCode = 'en'
+title = 'Wonder Mufflin'
+theme = 'wonder-mufflin'
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[sitemap]
+  changefreq = 'weekly'
+  filename = 'sitemap.xml'
+  priority = 0.5
+
+[outputs]
+  home = ['HTML', 'RSS']
+  section = ['HTML', 'RSS']
+
+[[menus.main]]
+  name = 'Home'
+  url = '/'
+  weight = 1
+
+[[menus.main]]
+  name = 'Recipes'
+  url = '/categories/recipes/'
+  weight = 2
+
+[[menus.main]]
+  name = 'Reviews'
+  url = '/categories/reviews/'
+  weight = 3
+
+[[menus.main]]
+  name = 'Tips'
+  url = '/categories/tips/'
+  weight = 4
+
+[[menus.main]]
+  name = 'History'
+  url = '/categories/history/'
+  weight = 5
+
+[[menus.main]]
+  name = 'Blog'
+  url = '/blog/'
+  weight = 6
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  description = 'The best chocolate muffins in the world'
+  theme_name = 'wonder-mufflin'
+  author_name = 'The Muffin Chef'
+  author_url = ''
+  author_job_title = 'Head Baker at Wonder Mufflin'
